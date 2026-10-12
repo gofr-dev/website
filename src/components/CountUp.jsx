@@ -19,7 +19,7 @@ import { useEffect, useRef, useState } from 'react'
 export function CountUp({ value, durationMs = 1500, format }) {
   const ref = useRef(null)
   const [n, setN] = useState(value)
-  const formatFn = format || ((x) => x.toLocaleString())
+  const formatFn = format || ((x) => x.toLocaleString('en-US'))
 
   useEffect(() => {
     if (typeof window === 'undefined') return
