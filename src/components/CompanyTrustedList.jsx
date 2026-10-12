@@ -31,7 +31,7 @@ export default function CompanyList() {
           <CountUp
             value={21500}
             durationMs={1500}
-            format={(n) => `${n.toLocaleString()}+`}
+            format={(n) => `${n.toLocaleString('en-US')}+`}
           />{' '}
           Developers at Companies Like:
         </h2>
