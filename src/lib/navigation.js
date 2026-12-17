@@ -355,6 +355,11 @@ export const navigation = [
                 href: "/docs/datasources/influxdb",
                 desc: "Learn how to connect to and interact with influxdb in GoFr."
             },
+            {
+                title: "pgx (PostgreSQL)",
+                href: "/docs/datasources/pgx",
+                desc: "Run ctx.SQL over the pgx driver for PostgreSQL, Supabase and CockroachDB, with the same DB_* configuration."
+            },
         ],
     },
     {
